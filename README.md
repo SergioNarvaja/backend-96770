@@ -45,7 +45,7 @@ El proyecto implementa una API REST para la gestión de adopciones de mascotas u
 Clonar el repositorio:
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/SergioNarvaja/backend-96770.git
 ```
 
 Ingresar al proyecto:
